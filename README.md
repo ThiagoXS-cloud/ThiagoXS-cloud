@@ -1,16 +1,13 @@
-## Hi there 👋
+# Charles Ans 🎤
 
-<!--
-**ThiagoXS-cloud/ThiagoXS-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hermosillo, Sonora • Hip-Hop / Rap Chill**
 
-Here are some ideas to get you started:
+Carlos Miguel Segura Ramírez, mejor conocido como **Charles Ans**, es uno de mis artistas favoritos. Su estilo relajado, beats con influencias de jazz y letras llenas de nostalgia hacen que su música sea perfecta para escuchar en cualquier momento.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎧 Rolas favoritas
+* **Si Nunca Va a Amanecer** — *Smile*
+* **Canela** — *Ataraxia*
+* **Papalote** — *Sui Generis*
+* **Andrómeda** — *Los No Tan Tristes*
+
+> *"Y aunque el mundo se caiga a pedazos, yo sigo escribiendo canciones para sanar el alma."*
